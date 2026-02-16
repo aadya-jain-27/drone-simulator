@@ -1,2 +1,3 @@
 # drone-simulator
 Physics-based UCAV drone flight simulator in Unity with realistic movement, camera follow system, and projectile shooting mechanics.
+Unmanned Combat Aerial Vehicle (UCAV) Flight Simulator built in Unity using C#. This project simulates physics-based drone movement, including takeoff, landing, yaw rotation, directional control, and terrain collision handling. Features include smooth camera follow, auto-braking, drone sound effects, and a bullet firing system with impact effects. Developed as part of a training internship project to explore real-time simulation and game physics.
